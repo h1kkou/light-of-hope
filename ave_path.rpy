@@ -1,0 +1,3 @@
+label ave:
+    e " "
+return
